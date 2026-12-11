@@ -1,11 +1,13 @@
+MACOSX_SDK_VERSION:
+- '11.0'
 c_compiler:
-- gcc
+- clang
 c_compiler_version:
-- '14'
+- '22'
 c_stdlib:
-- sysroot
+- macosx_deployment_target
 c_stdlib_version:
-- '2.17'
+- '11.0'
 cairo:
 - '1'
 channel_sources:
@@ -13,9 +15,7 @@ channel_sources:
 channel_targets:
 - conda-forge main
 cran_mirror:
-- https://cran.r-project.org
-docker_image:
-- quay.io/condaforge/linux-anvil-x86_64:alma9
+- https://cloud.r-project.org
 expat:
 - '2'
 freetype:
@@ -28,13 +28,15 @@ libjpeg_turbo:
 - '3'
 libtiff:
 - '4.7'
+macos_machine:
+- x86_64-apple-darwin13.4.0
 pin_run_as_build:
   r-base:
     min_pin: x.x
     max_pin: x.x
 r_base:
-- '4.4'
+- '4.6'
 target_platform:
-- linux-aarch64
+- osx-64
 zlib:
 - '1'
