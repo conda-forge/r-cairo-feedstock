@@ -23,7 +23,7 @@ freetype:
 glib:
 - '2'
 icu:
-- '78'
+- '79'
 libjpeg_turbo:
 - '3'
 libtiff:
