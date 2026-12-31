@@ -15,7 +15,7 @@ source:
     - patches/0002-rename-shared-library-to-RCairo-to-avoid-Windows-DLL.patch  # [win]
 
 build:
-  number: 3
+  number: 4
   rpaths:
     - lib/R/lib/
     - lib/
@@ -23,6 +23,7 @@ build:
     - '*/R.dll'           # [win]
     - '*/Rblas.dll'       # [win]
     - '*/Rlapack.dll'     # [win]
+    - '*/Rgraphapp.dll'   # [win]
 
 requirements:
   build:
